@@ -23,6 +23,20 @@ The toggle is designed to make switching between the two appearances feel natura
 - A focused, self-contained interface experiment.
 - Lightweight static files that can be hosted on GitHub Pages or another static web host.
 
+## 📜 License & Usage
+
+Soluna is available for free use under the **Soluna Attribution License (SAL) 1.0**.
+
+You may use, copy, modify, and redistribute this project, including for commercial purposes, as long as you clearly credit the original project and include a link to this repository.
+
+**Required attribution:**
+
+> Based on Soluna by Mohamed Ali — https://github.com/moh81676-afk/Soluna
+
+Keep the license and existing copyright notices with copies or substantial portions of the project. If you modify it, make it clear that your version has been changed and do not imply that it is the original, unmodified Soluna project.
+
+See the [LICENSE](LICENSE) file for the complete terms.
+
 ## 🧩 How it works
 
 The repository keeps the recreated page in three compressed parts. The `index.html` loader:
@@ -63,6 +77,7 @@ Soluna/
 ├── docs/
 │   └── images/
 │       └── soluna-overview.svg
+├── LICENSE
 └── README.md
 ```
 
