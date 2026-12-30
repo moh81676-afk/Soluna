@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="title desc">
+<title id="title">Soluna — Sun and Moon Theme Toggle</title>
+<desc id="desc">A visual concept showing Soluna switching between a warm daylight theme and a deep night theme.</desc>
+<defs>
+  <linearGradient id="day" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff4d7"/><stop offset="1" stop-color="#f6c96f"/></linearGradient>
+  <linearGradient id="night" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101c3c"/><stop offset="1" stop-color="#263f70"/></linearGradient>
+  <linearGradient id="sun" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff3a6"/><stop offset="1" stop-color="#f4a72f"/></linearGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="12" stdDeviation="15" flood-color="#101a30" flood-opacity=".18"/></filter>
+</defs>
+<rect width="1200" height="640" rx="30" fill="#f4f6fa"/>
+<text x="600" y="72" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="22" letter-spacing="7" font-weight="700" fill="#637087">DAYLIGHT MEETS NIGHTFALL</text>
+<text x="600" y="122" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="48" font-weight="750" fill="#15223a">Meet Soluna</text>
+<text x="600" y="158" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="19" fill="#647187">One elegant toggle. Two atmospheric modes.</text>
+<g filter="url(#shadow)">
+  <rect x="70" y="205" width="510" height="340" rx="24" fill="url(#day)"/>
+  <rect x="620" y="205" width="510" height="340" rx="24" fill="url(#night)"/>
+</g>
+<g opacity=".35" fill="#fff"><circle cx="155" cy="270" r="38"/><circle cx="190" cy="260" r="48"/><circle cx="224" cy="273" r="32"/><rect x="150" y="270" width="75" height="32" rx="16"/></g>
+<circle cx="325" cy="345" r="76" fill="url(#sun)"/>
+<g stroke="#f6b83e" stroke-width="7" stroke-linecap="round" opacity=".9">
+<path d="M325 235v-22M325 477v-22M215 345h-22M457 345h-22M247 267l-16-16M419 439l-16-16M403 267l16-16M247 423l-16 16"/>
+</g>
+<path d="M90 485 Q220 410 345 475 T560 465 V545 H90Z" fill="#e6a94e" opacity=".38"/>
+<text x="325" y="520" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="21" font-weight="700" fill="#65451c">LIGHT MODE</text>
+<g fill="#dce9ff" opacity=".9"><circle cx="720" cy="275" r="3"/><circle cx="790" cy="330" r="2.5"/><circle cx="1010" cy="260" r="3"/><circle cx="1060" cy="390" r="2"/><circle cx="900" cy="235" r="2"/><circle cx="740" cy="420" r="2"/><circle cx="985" cy="455" r="3"/></g>
+<circle cx="875" cy="345" r="83" fill="#f5e9c8"/>
+<circle cx="910" cy="315" r="78" fill="#1c2e55"/>
+<path d="M670 485 Q820 420 945 480 T1110 460 V545 H670Z" fill="#0a1530" opacity=".5"/>
+<text x="875" y="520" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="21" font-weight="700" fill="#e8efff">DARK MODE</text>
+<g transform="translate(540 285)" filter="url(#shadow)">
+  <rect x="0" y="0" width="120" height="58" rx="29" fill="#182746" stroke="#fff" stroke-width="4"/>
+  <circle cx="31" cy="29" r="22" fill="#f8cf72"/>
+  <path d="M83 14a17 17 0 1 0 19 28 18 18 0 0 1-19-28Z" fill="#e7efff"/>
+</g>
+<text x="600" y="600" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="15" fill="#7b879a">SOLUNA • SUN + MOON THEME SWITCH</text>
+</svg>
